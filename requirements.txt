@@ -1,5 +1,6 @@
 ipykernel
 catboost
+dill
 matplotlib
 numpy
 pandas
